@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Connect with M Marline Pierre Pierre, Developer and Creative Designer based in Toronto, Ontario, Canada.">
+    <title>Contact | M Marline Pierre Pierre</title>
+    <link rel="stylesheet" href="css/app.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="brand">
+                <img src="images/logo.png" alt="MPP Developer and Creative Designer">
+            </a>
+
+            <nav class="navigation" aria-label="Main navigation">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Me</a></li>
+                    <li><a href="skills.html">Technical Skills</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="creative-studio.html">Creative Studio</a></li>
+                    <li><a href="resume.html">Résumé</a></li>
+                    <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Page Banner -->
+        <section class="page-hero">
+            <div class="signature-stars" aria-hidden="true">★★★★★</div>
+
+            <p class="eyebrow">Meaningful Connections</p>
+
+            <div class="ornate-heading">
+                <svg class="gold-flourish" viewBox="0 0 320 60" aria-hidden="true">
+                    <path d="M2 38 C90 -45 145 105 318 18"/>
+                    <path d="M35 38 C110 -15 175 95 290 25"/>
+                </svg>
+
+                <h1>Contact Me</h1>
+
+                <svg class="gold-flourish flourish-right" viewBox="0 0 320 60" aria-hidden="true">
+                    <path d="M2 38 C90 -45 145 105 318 18"/>
+                    <path d="M35 38 C110 -15 175 95 290 25"/>
+                </svg>
+            </div>
+
+            <p>Every meaningful collaboration begins with a conversation.</p>
+        </section>
+
+        <!-- Professional Office Photograph -->
+        <section class="contact-office">
+            <img src="images/contact-office.png"
+                 alt="M Marline Pierre Pierre seated at her professional workspace">
+        </section>
+
+        <!-- Contact Introduction -->
+        <section class="section contact-section">
+
+            <div class="section-heading">
+                <p class="eyebrow">Open to New Possibilities</p>
+                <h2>Contact Me</h2>
+                <p>
+                    Whether you are interested in professional opportunities,
+                    creative collaborations or discussing a digital project,
+                    I would be delighted to hear from you.
+                </p>
+            </div>
+
+            <div class="contact-grid">
+
+                <!-- Contact Information -->
+                <div class="contact-information">
+
+                    <h2>Contact Information</h2>
+
+                    <div class="contact-detail">
+                        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Scarborough, Toronto, Ontario, Canada</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        <div>
+                            <h3>Professional Email</h3>
+                            <a href="mailto:pierrepierremarie5@gmail.com">
+                                pierrepierremarie5@gmail.com
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                        <div>
+                            <h3>LinkedIn</h3>
+                            <a href="https://www.linkedin.com/in/marline-pierre-pierre-03b672b4/"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Connect with me on LinkedIn
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <i class="fa-brands fa-github" aria-hidden="true"></i>
+                        <div>
+                            <h3>GitHub</h3>
+                            <a href="https://github.com/Mariep276"
+                               target="_blank"
+                               rel="noopener noreferrer">
+                                Explore my GitHub profile
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-panel">
+
+                    <h2>Send Me a Message</h2>
+
+                    <p>
+                        I welcome inquiries and opportunities to connect,
+                        collaborate and create.
+                    </p>
+
+                    <form id="contactForm" class="contact-form" action="https://formspree.io/f/myejnoyw" method="POST">
+
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <input
+                                type="text"
+                                id="fullName"
+                                name="name"
+                                placeholder="Enter your full name"
+                                autocomplete="name"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email address"
+                                autocomplete="email"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input
+                                type="text"
+                                id="subject"
+                                name="subject"
+                                placeholder="Enter your subject"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="6"
+                                placeholder="How may I help you?"
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-gold">
+                            <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                            Send Message
+                        </button>
+
+                        <p class="form-status" id="formStatus" aria-live="polite">
+                            Online message delivery is not yet configured.
+                            Please contact me directly by email.
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Professional Opportunities -->
+        <section class="section contact-opportunities">
+
+            <div class="section-heading">
+                <p class="eyebrow">Building the Future</p>
+                <h2>Professional Opportunities</h2>
+                <p>
+                    I welcome opportunities that encourage creativity,
+                    continuous learning and professional growth.
+                </p>
+            </div>
+
+            <div class="journey-grid">
+
+                <article class="journey-card">
+                    <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+                    <h3>Career Opportunities</h3>
+                    <p>
+                        Opportunities in web development, digital design
+                        and creative technology.
+                    </p>
+                </article>
+
+                <article class="journey-card">
+                    <i class="fa-solid fa-handshake" aria-hidden="true"></i>
+                    <h3>Professional Collaboration</h3>
+                    <p>
+                        Meaningful partnerships built on communication,
+                        integrity and shared objectives.
+                    </p>
+                </article>
+
+                <article class="journey-card">
+                    <i class="fa-solid fa-lightbulb" aria-hidden="true"></i>
+                    <h3>Creative Projects</h3>
+                    <p>
+                        Transforming imaginative concepts into elegant,
+                        functional and engaging digital experiences.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Professional Philosophy -->
+        <section class="signature-section">
+
+            <p class="eyebrow">My Professional Philosophy</p>
+
+            <blockquote>
+                My word is my bond.<br>
+                My work is my signature.
+            </blockquote>
+
+            <p class="signature-name">M Marline Pierre Pierre</p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <a href="index.html" class="footer-brand">
+                <img src="images/logo.png"
+                     alt="MPP Developer and Creative Designer"
+                     loading="lazy">
+            </a>
+
+            <p>M Marline Pierre Pierre</p>
+            <p>Developer &amp; Creative Designer</p>
+
+            <div class="social-icons">
+
+                <a href="https://github.com/Mariep276"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Visit my GitHub profile">
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/marline-pierre-pierre-03b672b4/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Visit my LinkedIn profile">
+                    <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                </a>
+
+                <a href="mailto:pierrepierremarie5@gmail.com"
+                   aria-label="Send me an email">
+                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                </a>
+
+            </div>
+
+            <p class="copyright">
+                &copy; 2026 M Marline Pierre Pierre. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
